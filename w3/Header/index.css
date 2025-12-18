@@ -1,0 +1,143 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    margin: 0 20px 0 15px;
+}
+
+header {
+    height: 60px;
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    padding: 0 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.Headings {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 0;
+}
+
+.Headings li {
+    list-style: none;
+    cursor: pointer;
+    padding: 0 18px;
+    white-space: nowrap;
+}
+
+.Headings li a {
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.Headings li a i {
+    color: black;
+    padding-left: 5px;
+    font-size: 11px;
+}
+
+.search-container {
+    margin: 0 20px 0 10px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    padding: 6px 15px;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    width: 180px;
+}
+
+.search-input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+    font-style: italic;
+    width: 100%;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+    font-size: 16px;
+    padding: 0 8px;
+    margin-left: 8px;
+}
+
+.search-btn:hover {
+    color: #333;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #333;
+    font-size: 20px;
+    padding: 5px 15px;
+    margin-left: -10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.right-nav {
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+    gap: 25px;
+    margin-left: 290px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #4CAF50;
+}
+
+.sign-in-btn {
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s;
+}
+
+.sign-in-btn:hover {
+    background-color: #45a049;
+}
