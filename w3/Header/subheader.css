@@ -1,0 +1,86 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.Sub-header {
+    position: relative;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    text-decoration: none;
+    overflow-x: auto;
+    /* overflow-y: hidden; */
+
+}
+
+.Sub-header ul {
+    height: 30px;
+    width: 128%;
+    background-color: #282A35;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: #f1f1f1;
+    gap: 50px;
+    list-style: none;
+
+}
+
+.Sub-header ul li a {
+    color: #f1f1f1;
+    list-style: none;
+
+    text-decoration: none;
+
+}
+
+.Sub-header::-webkit-scrollbar {
+    display: none;
+    height: 0;
+}
+
+.right-arrow {
+
+    position: fixed;
+    right: 0px;
+    top: 60px;
+    color: #f1f1f1;
+    background-color: #282A35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px;
+    width: 26px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.left-arrow {
+    position: fixed;
+    left: 0px; 
+    top: 60px; 
+    color: #f1f1f1;
+    background-color: #282A35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   height: 26px;
+    width: 26px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 100;
+    pointer-events: auto;
+    display: none; 
+}
+
+
+.Sub-header:hover .left-arrow {
+    display: flex;
+    animation: fadeIn 3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
